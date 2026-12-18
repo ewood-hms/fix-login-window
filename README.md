@@ -2,7 +2,17 @@
 
 Make the macOS login window show a **list of users** instead of making you type your username.
 
-## Quick start (step by step)
+## One-liner
+
+Clone and apply in a single command (enter your admin password when asked), then log out or restart:
+
+```bash
+git clone https://github.com/ewood-hms/fix-login-window.git && sudo bash fix-login-window/login-window-list.sh list
+```
+
+Already cloned? `git -C fix-login-window pull && sudo bash fix-login-window/login-window-list.sh list`
+
+## Step by step
 
 1. **Open Terminal** (Spotlight: press Cmd+Space, type "Terminal", press Return).
 2. **Check that git is installed:**
